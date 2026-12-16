@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="540" viewBox="0 0 840 540" role="img" aria-label="HALO abstract motion tile">
+  
+  <defs>
+    <linearGradient id="bg05" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0D13"/>
+      <stop offset="100%" stop-color="#252B3A"/>
+    </linearGradient>
+    <radialGradient id="glow05" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#94A3B8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent05" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="55%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <linearGradient id="accentV05" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C7D2FE"/>
+      <stop offset="50%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="fade05" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="blur05" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+    <filter id="blurS05" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="grain05" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+    </filter>
+  </defs>
+  
+  <rect width="840" height="540" fill="url(#bg05)"/>
+  <circle cx="250" cy="80" r="280" fill="url(#glow05)"/>
+  <circle cx="565" cy="252" r="250" fill="#94A3B8" opacity="0.35" filter="url(#blur05)"/>
+  <g opacity="0.5" fill="#E2E8F0">
+    <circle cx="62" cy="180" r="1.6"/><circle cx="88" cy="180" r="1.6"/><circle cx="114" cy="180" r="1.6"/><circle cx="140" cy="180" r="1.6"/><circle cx="166" cy="180" r="1.6"/><circle cx="192" cy="180" r="1.6"/><circle cx="218" cy="180" r="1.6"/><circle cx="62" cy="206" r="1.6"/><circle cx="88" cy="206" r="1.6"/><circle cx="114" cy="206" r="1.6"/><circle cx="140" cy="206" r="1.6"/><circle cx="166" cy="206" r="1.6"/><circle cx="192" cy="206" r="1.6"/><circle cx="218" cy="206" r="1.6"/><circle cx="62" cy="232" r="1.6"/><circle cx="88" cy="232" r="1.6"/><circle cx="114" cy="232" r="1.6"/><circle cx="140" cy="232" r="1.6"/><circle cx="166" cy="232" r="1.6"/><circle cx="192" cy="232" r="1.6"/><circle cx="218" cy="232" r="1.6"/><circle cx="62" cy="258" r="1.6"/><circle cx="88" cy="258" r="1.6"/><circle cx="114" cy="258" r="1.6"/><circle cx="140" cy="258" r="1.6"/><circle cx="166" cy="258" r="1.6"/><circle cx="192" cy="258" r="1.6"/><circle cx="218" cy="258" r="1.6"/><circle cx="62" cy="284" r="1.6"/><circle cx="88" cy="284" r="1.6"/><circle cx="114" cy="284" r="1.6"/><circle cx="140" cy="284" r="1.6"/><circle cx="166" cy="284" r="1.6"/><circle cx="192" cy="284" r="1.6"/><circle cx="218" cy="284" r="1.6"/>
+  </g>
+  <ellipse cx="565" cy="252" rx="274" ry="76" fill="none" stroke="#E2E8F0" stroke-opacity="0.3" stroke-width="1.5" transform="rotate(-20 565 252)"/>
+  <g transform="rotate(-22 565 252)">
+    <ellipse cx="565" cy="252" rx="252" ry="70" fill="none" stroke="url(#accent05)" stroke-width="16" opacity="0.9"/>
+    <path d="M 317 252 A 248 70 0 0 0 813 252" fill="none" stroke="#C7D2FE" stroke-width="3" opacity="0.65"/>
+  </g>
+  <defs>
+    <radialGradient id="sphere05" cx="34%" cy="26%" r="82%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="16%" stop-color="#C7D2FE"/>
+      <stop offset="46%" stop-color="#E2E8F0"/>
+      <stop offset="80%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#08030F"/>
+    </radialGradient>
+    <radialGradient id="rim05" cx="70%" cy="80%" r="60%">
+      <stop offset="60%" stop-color="#C7D2FE" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#C7D2FE" stop-opacity="0.55"/>
+    </radialGradient>
+  </defs>
+  <circle cx="565" cy="252" r="138" fill="url(#sphere05)"/>
+  <circle cx="565" cy="252" r="138" fill="url(#rim05)"/>
+  <ellipse cx="523" cy="194" rx="44" ry="22" fill="#FFFFFF" opacity="0.5" transform="rotate(-28 523 194)" filter="url(#blurS05)"/>
+  <circle cx="194" cy="160" r="13" fill="#C7D2FE"/>
+  <circle cx="194" cy="160" r="27" fill="none" stroke="#C7D2FE" stroke-opacity="0.35"/>
+  <circle cx="724" cy="404" r="7" fill="#E2E8F0"/>
+  <circle cx="96" cy="382" r="4" fill="#C7D2FE" opacity="0.8"/>
+  <ellipse cx="565" cy="458" rx="180" ry="20" fill="#000" opacity="0.45" filter="url(#blurS05)"/>
+  <rect x="0" y="425" width="840" height="115" fill="url(#fade05)"/>
+  <rect width="840" height="540" filter="url(#grain05)" opacity="0.16" style="mix-blend-mode:overlay"/>
+  <rect x="0" y="0" width="840" height="86" fill="url(#bg05)" opacity="0.38"/>
+  <text x="40" y="46" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="4" fill="#FFFFFF" fill-opacity="0.62">MOTION STUDY</text>
+  <text x="40" y="508" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="800" letter-spacing="2.5" fill="#FFFFFF" fill-opacity="0.96">HALO</text>
+  <text x="800" y="508" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#FFFFFF" fill-opacity="0.62">05 / 12</text>
+  <rect x="0.75" y="0.75" width="838.5" height="538.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+</svg>
